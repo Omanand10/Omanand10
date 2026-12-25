@@ -53,8 +53,8 @@
 
 ## 📊 GitHub Stats
 
-![GitHub activity stats](https://github-readme-stats.vercel.app/api?username=Omanand10&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![GitHub contribution streak](https://nirzak-streak-stats.vercel.app/?user=Omanand10&theme=dark&hide_border=true)<br/>
+![GitHub contribution totals and streak](https://streak-stats.demolab.com/?user=Omanand10&theme=dark&hide_border=true)<br/>
+![Public GitHub repository stats](https://github-readme-stats.vercel.app/api?username=Omanand10&theme=dark&hide_border=true)<br/>
 ![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Omanand10&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
 ---
