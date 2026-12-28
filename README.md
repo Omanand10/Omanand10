@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Hi 👋, I'm Om Anand Jha</h1>
+<h1>Hi , I'm Om Anand Jha</h1>
 
 </div>
 
